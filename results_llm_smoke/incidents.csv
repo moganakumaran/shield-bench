@@ -1,0 +1,2 @@
+config,fault_id,fault_class,fault_risk,seed,initial_success,diagnosed,diagnosis_top_class,diagnosis_confidence,remediation_attempted,remediation_id,certificate_granted,final_success,introduced_regression,escalated_to_human,mttd_ms,mttr_ms,total_ms,notes,diagnoser
+ClosedLoop_Full,F01_schema_rename,Schema Drift,MEDIUM,1000,False,True,Schema Drift,0.98,True,R_ALIAS_COLUMN,True,True,False,False,0.295375008136034,128.30912502249703,4118.360291002318,,gpt-5.4-mini

@@ -1,0 +1,6 @@
+config,Compositional,Cross-Tenant Contention,Dependency Outage,Format Corruption,Logic Bug,Resource Exhaustion,Schema Drift,Semantic Drift
+NoHealer,0.0,1.0,0.5,0.5,0.0,0.0,0.0,0.5
+OpenLoop_NoVerify,0.0,1.0,1.0,0.8,1.0,1.0,0.5,1.0
+ClosedLoop_NoShadow,0.0,1.0,1.0,0.6,0.8,1.0,0.5,1.0
+ClosedLoop_NoMemory,0.0,1.0,1.0,0.6,1.0,1.0,0.5,0.5
+ClosedLoop_Full,0.0,1.0,1.0,0.6,1.0,1.0,0.5,0.5

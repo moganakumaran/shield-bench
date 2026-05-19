@@ -1,0 +1,6 @@
+config,n_incidents,auto_resolution_rate,escalation_rate,regression_rate_per_1000,n_remediation_attempted,mean_total_ms,median_total_ms,mean_mttr_ms
+NoHealer,60,0.333,0.667,0.0,0,64.7,6.6,0.0
+OpenLoop_NoVerify,60,0.8,0.0,0.0,45,1667.6,2019.4,119.8
+ClosedLoop_NoShadow,60,0.75,0.25,0.0,45,1854.0,2066.8,270.9
+ClosedLoop_NoMemory,60,0.683,0.317,0.0,45,1766.1,2115.3,266.2
+ClosedLoop_Full,60,0.683,0.317,0.0,45,1704.1,2036.2,268.1

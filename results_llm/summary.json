@@ -1,0 +1,170 @@
+{
+  "summary_by_config": [
+    {
+      "config": "NoHealer",
+      "n_incidents": 60,
+      "auto_resolution_rate": 0.333,
+      "escalation_rate": 0.667,
+      "regression_rate_per_1000": 0.0,
+      "n_remediation_attempted": 0,
+      "mean_total_ms": 64.7,
+      "median_total_ms": 6.6,
+      "mean_mttr_ms": 0.0
+    },
+    {
+      "config": "OpenLoop_NoVerify",
+      "n_incidents": 60,
+      "auto_resolution_rate": 0.8,
+      "escalation_rate": 0.0,
+      "regression_rate_per_1000": 0.0,
+      "n_remediation_attempted": 45,
+      "mean_total_ms": 1667.6,
+      "median_total_ms": 2019.4,
+      "mean_mttr_ms": 119.8
+    },
+    {
+      "config": "ClosedLoop_NoShadow",
+      "n_incidents": 60,
+      "auto_resolution_rate": 0.75,
+      "escalation_rate": 0.25,
+      "regression_rate_per_1000": 0.0,
+      "n_remediation_attempted": 45,
+      "mean_total_ms": 1854.0,
+      "median_total_ms": 2066.8,
+      "mean_mttr_ms": 270.9
+    },
+    {
+      "config": "ClosedLoop_NoMemory",
+      "n_incidents": 60,
+      "auto_resolution_rate": 0.683,
+      "escalation_rate": 0.317,
+      "regression_rate_per_1000": 0.0,
+      "n_remediation_attempted": 45,
+      "mean_total_ms": 1766.1,
+      "median_total_ms": 2115.3,
+      "mean_mttr_ms": 266.2
+    },
+    {
+      "config": "ClosedLoop_Full",
+      "n_incidents": 60,
+      "auto_resolution_rate": 0.683,
+      "escalation_rate": 0.317,
+      "regression_rate_per_1000": 0.0,
+      "n_remediation_attempted": 45,
+      "mean_total_ms": 1704.1,
+      "median_total_ms": 2036.2,
+      "mean_mttr_ms": 268.1
+    }
+  ],
+  "auto_resolution_by_fault_class": [
+    {
+      "config": "NoHealer",
+      "Compositional": 0.0,
+      "Cross-Tenant Contention": 1.0,
+      "Dependency Outage": 0.5,
+      "Format Corruption": 0.5,
+      "Logic Bug": 0.0,
+      "Resource Exhaustion": 0.0,
+      "Schema Drift": 0.0,
+      "Semantic Drift": 0.5
+    },
+    {
+      "config": "OpenLoop_NoVerify",
+      "Compositional": 0.0,
+      "Cross-Tenant Contention": 1.0,
+      "Dependency Outage": 1.0,
+      "Format Corruption": 0.8,
+      "Logic Bug": 1.0,
+      "Resource Exhaustion": 1.0,
+      "Schema Drift": 0.5,
+      "Semantic Drift": 1.0
+    },
+    {
+      "config": "ClosedLoop_NoShadow",
+      "Compositional": 0.0,
+      "Cross-Tenant Contention": 1.0,
+      "Dependency Outage": 1.0,
+      "Format Corruption": 0.6,
+      "Logic Bug": 0.8,
+      "Resource Exhaustion": 1.0,
+      "Schema Drift": 0.5,
+      "Semantic Drift": 1.0
+    },
+    {
+      "config": "ClosedLoop_NoMemory",
+      "Compositional": 0.0,
+      "Cross-Tenant Contention": 1.0,
+      "Dependency Outage": 1.0,
+      "Format Corruption": 0.6,
+      "Logic Bug": 1.0,
+      "Resource Exhaustion": 1.0,
+      "Schema Drift": 0.5,
+      "Semantic Drift": 0.5
+    },
+    {
+      "config": "ClosedLoop_Full",
+      "Compositional": 0.0,
+      "Cross-Tenant Contention": 1.0,
+      "Dependency Outage": 1.0,
+      "Format Corruption": 0.6,
+      "Logic Bug": 1.0,
+      "Resource Exhaustion": 1.0,
+      "Schema Drift": 0.5,
+      "Semantic Drift": 0.5
+    }
+  ],
+  "diagnoser_accuracy": {
+    "overall_accuracy": 0.778,
+    "n_incidents_diagnosed": 45,
+    "per_class": {
+      "Schema Drift": {
+        "acc": 1.0,
+        "n": 10
+      },
+      "Format Corruption": {
+        "acc": 1.0,
+        "n": 5
+      },
+      "Semantic Drift": {
+        "acc": 0.0,
+        "n": 5
+      },
+      "Resource Exhaustion": {
+        "acc": 1.0,
+        "n": 5
+      },
+      "Dependency Outage": {
+        "acc": 1.0,
+        "n": 5
+      },
+      "Logic Bug": {
+        "acc": 1.0,
+        "n": 5
+      },
+      "Cross-Tenant Contention": {
+        "acc": 0.0,
+        "n": 5
+      },
+      "Compositional": {
+        "acc": 1.0,
+        "n": 5
+      }
+    }
+  },
+  "verifier_decision_quality": {
+    "n_rejections": 19,
+    "n_total_full_config": 60,
+    "rejection_rate": 0.317,
+    "ground_truth_eval": {
+      "TP": 12,
+      "FP": 7,
+      "FN": 0,
+      "TN": 26,
+      "precision": 0.632,
+      "recall": 1.0
+    }
+  },
+  "memory_study": null,
+  "n_total_incidents": 300,
+  "n_total_memory_rounds": 0
+}

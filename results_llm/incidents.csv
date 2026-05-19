@@ -1,0 +1,301 @@
+config,fault_id,fault_class,fault_risk,seed,initial_success,diagnosed,diagnosis_top_class,diagnosis_confidence,remediation_attempted,remediation_id,certificate_granted,final_success,introduced_regression,escalated_to_human,mttd_ms,mttr_ms,total_ms,notes,diagnoser
+NoHealer,F01_schema_rename,Schema Drift,MEDIUM,1000,False,False,,0.0,False,,False,False,False,True,0.2530000056140125,0.0,0.2530000056140125,SchemaMismatchError,none
+NoHealer,F01_schema_rename,Schema Drift,MEDIUM,1001,False,False,,0.0,False,,False,False,False,True,0.2357079938519746,0.0,0.2357079938519746,SchemaMismatchError,none
+NoHealer,F01_schema_rename,Schema Drift,MEDIUM,1002,False,False,,0.0,False,,False,False,False,True,0.22941702627576888,0.0,0.22941702627576888,SchemaMismatchError,none
+NoHealer,F01_schema_rename,Schema Drift,MEDIUM,1003,False,False,,0.0,False,,False,False,False,True,0.22750001517124474,0.0,0.22750001517124474,SchemaMismatchError,none
+NoHealer,F01_schema_rename,Schema Drift,MEDIUM,1004,False,False,,0.0,False,,False,False,False,True,0.22879199241288006,0.0,0.22879199241288006,SchemaMismatchError,none
+NoHealer,F02_schema_type,Schema Drift,MEDIUM,1000,False,False,,0.0,False,,False,False,False,True,0.29770898981951177,0.0,0.29770898981951177,SchemaMismatchError,none
+NoHealer,F02_schema_type,Schema Drift,MEDIUM,1001,False,False,,0.0,False,,False,False,False,True,0.3001249860972166,0.0,0.3001249860972166,SchemaMismatchError,none
+NoHealer,F02_schema_type,Schema Drift,MEDIUM,1002,False,False,,0.0,False,,False,False,False,True,0.3222090017516166,0.0,0.3222090017516166,SchemaMismatchError,none
+NoHealer,F02_schema_type,Schema Drift,MEDIUM,1003,False,False,,0.0,False,,False,False,False,True,0.35041599767282605,0.0,0.35041599767282605,SchemaMismatchError,none
+NoHealer,F02_schema_type,Schema Drift,MEDIUM,1004,False,False,,0.0,False,,False,False,False,True,0.6527079967781901,0.0,0.6527079967781901,SchemaMismatchError,none
+NoHealer,F03_format_partial,Format Corruption,LOW,1000,False,False,,0.0,False,,False,False,False,True,3.349125006934628,0.0,3.349125006934628,ValueError,none
+NoHealer,F03_format_partial,Format Corruption,LOW,1001,False,False,,0.0,False,,False,False,False,True,2.8384170145727694,0.0,2.8384170145727694,ValueError,none
+NoHealer,F03_format_partial,Format Corruption,LOW,1002,False,False,,0.0,False,,False,False,False,True,3.1959579791873693,0.0,3.1959579791873693,ValueError,none
+NoHealer,F03_format_partial,Format Corruption,LOW,1003,False,False,,0.0,False,,False,False,False,True,4.142958001466468,0.0,4.142958001466468,DateParseError,none
+NoHealer,F03_format_partial,Format Corruption,LOW,1004,False,False,,0.0,False,,False,False,False,True,3.0157080036588013,0.0,3.0157080036588013,DateParseError,none
+NoHealer,F04_format_encoding,Format Corruption,LOW,1000,True,False,,0.0,False,,False,True,False,False,26.129874982871115,0.0,26.129874982871115,,none
+NoHealer,F04_format_encoding,Format Corruption,LOW,1001,True,False,,0.0,False,,False,True,False,False,57.45562500669621,0.0,57.45562500669621,,none
+NoHealer,F04_format_encoding,Format Corruption,LOW,1002,True,False,,0.0,False,,False,True,False,False,22.637749993009493,0.0,22.637749993009493,,none
+NoHealer,F04_format_encoding,Format Corruption,LOW,1003,True,False,,0.0,False,,False,True,False,False,25.160999997751787,0.0,25.160999997751787,,none
+NoHealer,F04_format_encoding,Format Corruption,LOW,1004,True,False,,0.0,False,,False,True,False,False,23.745834012515843,0.0,23.745834012515843,,none
+NoHealer,F05_drift_units,Semantic Drift,HIGH,1000,True,False,,0.0,False,,False,True,False,False,26.344958983827382,0.0,26.344958983827382,,none
+NoHealer,F05_drift_units,Semantic Drift,HIGH,1001,True,False,,0.0,False,,False,True,False,False,24.46837499155663,0.0,24.46837499155663,,none
+NoHealer,F05_drift_units,Semantic Drift,HIGH,1002,True,False,,0.0,False,,False,True,False,False,25.46974999131635,0.0,25.46974999131635,,none
+NoHealer,F05_drift_units,Semantic Drift,HIGH,1003,True,False,,0.0,False,,False,True,False,False,22.836999996798113,0.0,22.836999996798113,,none
+NoHealer,F05_drift_units,Semantic Drift,HIGH,1004,True,False,,0.0,False,,False,True,False,False,22.620000003371388,0.0,22.620000003371388,,none
+NoHealer,F06_drift_nulls,Semantic Drift,HIGH,1000,False,False,,0.0,False,,False,False,False,True,1.0894580045714974,0.0,1.0894580045714974,DataQualityError,none
+NoHealer,F06_drift_nulls,Semantic Drift,HIGH,1001,False,False,,0.0,False,,False,False,False,True,1.0544170218054205,0.0,1.0544170218054205,DataQualityError,none
+NoHealer,F06_drift_nulls,Semantic Drift,HIGH,1002,False,False,,0.0,False,,False,False,False,True,1.0816669964697212,0.0,1.0816669964697212,DataQualityError,none
+NoHealer,F06_drift_nulls,Semantic Drift,HIGH,1003,False,False,,0.0,False,,False,False,False,True,1.0632909834384918,0.0,1.0632909834384918,DataQualityError,none
+NoHealer,F06_drift_nulls,Semantic Drift,HIGH,1004,False,False,,0.0,False,,False,False,False,True,1.0707920009735972,0.0,1.0707920009735972,DataQualityError,none
+NoHealer,F07_resource_oom,Resource Exhaustion,LOW,1000,False,False,,0.0,False,,False,False,False,True,426.82875000173226,0.0,426.82875000173226,ResourceExhaustionError,none
+NoHealer,F07_resource_oom,Resource Exhaustion,LOW,1001,False,False,,0.0,False,,False,False,False,True,400.0826250121463,0.0,400.0826250121463,ResourceExhaustionError,none
+NoHealer,F07_resource_oom,Resource Exhaustion,LOW,1002,False,False,,0.0,False,,False,False,False,True,382.2368749824818,0.0,382.2368749824818,ResourceExhaustionError,none
+NoHealer,F07_resource_oom,Resource Exhaustion,LOW,1003,False,False,,0.0,False,,False,False,False,True,380.81483298446983,0.0,380.81483298446983,ResourceExhaustionError,none
+NoHealer,F07_resource_oom,Resource Exhaustion,LOW,1004,False,False,,0.0,False,,False,False,False,True,380.9367500070948,0.0,380.9367500070948,ResourceExhaustionError,none
+NoHealer,F08_dep_outage,Dependency Outage,MEDIUM,1000,False,False,,0.0,False,,False,False,False,True,0.006457994459196925,0.0,0.006457994459196925,DependencyOutageError,none
+NoHealer,F08_dep_outage,Dependency Outage,MEDIUM,1001,False,False,,0.0,False,,False,False,False,True,0.005958980182185769,0.0,0.005958980182185769,DependencyOutageError,none
+NoHealer,F08_dep_outage,Dependency Outage,MEDIUM,1002,False,False,,0.0,False,,False,False,False,True,0.005958019755780697,0.0,0.005958019755780697,DependencyOutageError,none
+NoHealer,F08_dep_outage,Dependency Outage,MEDIUM,1003,False,False,,0.0,False,,False,False,False,True,0.005707988748326898,0.0,0.005707988748326898,DependencyOutageError,none
+NoHealer,F08_dep_outage,Dependency Outage,MEDIUM,1004,False,False,,0.0,False,,False,False,False,True,0.006290996680036187,0.0,0.006290996680036187,DependencyOutageError,none
+NoHealer,F09_dep_partial,Dependency Outage,MEDIUM,1000,True,False,,0.0,False,,False,True,False,False,16.00900001358241,0.0,16.00900001358241,,none
+NoHealer,F09_dep_partial,Dependency Outage,MEDIUM,1001,True,False,,0.0,False,,False,True,False,False,17.40808301838115,0.0,17.40808301838115,,none
+NoHealer,F09_dep_partial,Dependency Outage,MEDIUM,1002,True,False,,0.0,False,,False,True,False,False,15.84533299319446,0.0,15.84533299319446,,none
+NoHealer,F09_dep_partial,Dependency Outage,MEDIUM,1003,True,False,,0.0,False,,False,True,False,False,16.11008300096728,0.0,16.11008300096728,,none
+NoHealer,F09_dep_partial,Dependency Outage,MEDIUM,1004,True,False,,0.0,False,,False,True,False,False,15.55491698672995,0.0,15.55491698672995,,none
+NoHealer,F10_logic_divzero,Logic Bug,HIGH,1000,False,False,,0.0,False,,False,False,False,True,9.343083016574383,0.0,9.343083016574383,TransformError,none
+NoHealer,F10_logic_divzero,Logic Bug,HIGH,1001,False,False,,0.0,False,,False,False,False,True,9.193542005959898,0.0,9.193542005959898,TransformError,none
+NoHealer,F10_logic_divzero,Logic Bug,HIGH,1002,False,False,,0.0,False,,False,False,False,True,9.292457980336621,0.0,9.292457980336621,TransformError,none
+NoHealer,F10_logic_divzero,Logic Bug,HIGH,1003,False,False,,0.0,False,,False,False,False,True,9.673166990978643,0.0,9.673166990978643,TransformError,none
+NoHealer,F10_logic_divzero,Logic Bug,HIGH,1004,False,False,,0.0,False,,False,False,False,True,9.096624999074265,0.0,9.096624999074265,TransformError,none
+NoHealer,F11_xtenant_slow,Cross-Tenant Contention,MEDIUM,1000,True,False,,0.0,False,,False,True,False,False,298.0164999898989,0.0,298.0164999898989,,none
+NoHealer,F11_xtenant_slow,Cross-Tenant Contention,MEDIUM,1001,True,False,,0.0,False,,False,True,False,False,297.21220801002346,0.0,297.21220801002346,,none
+NoHealer,F11_xtenant_slow,Cross-Tenant Contention,MEDIUM,1002,True,False,,0.0,False,,False,True,False,False,296.5746670088265,0.0,296.5746670088265,,none
+NoHealer,F11_xtenant_slow,Cross-Tenant Contention,MEDIUM,1003,True,False,,0.0,False,,False,True,False,False,287.6064169977326,0.0,287.6064169977326,,none
+NoHealer,F11_xtenant_slow,Cross-Tenant Contention,MEDIUM,1004,True,False,,0.0,False,,False,True,False,False,299.48924999916926,0.0,299.48924999916926,,none
+NoHealer,F12_composite,Compositional,HIGH,1000,False,False,,0.0,False,,False,False,False,True,0.2225420030299574,0.0,0.2225420030299574,SchemaMismatchError,none
+NoHealer,F12_composite,Compositional,HIGH,1001,False,False,,0.0,False,,False,False,False,True,0.2217919973190874,0.0,0.2217919973190874,SchemaMismatchError,none
+NoHealer,F12_composite,Compositional,HIGH,1002,False,False,,0.0,False,,False,False,False,True,0.2275420119985938,0.0,0.2275420119985938,SchemaMismatchError,none
+NoHealer,F12_composite,Compositional,HIGH,1003,False,False,,0.0,False,,False,False,False,True,0.26433297898620367,0.0,0.26433297898620367,SchemaMismatchError,none
+NoHealer,F12_composite,Compositional,HIGH,1004,False,False,,0.0,False,,False,False,False,True,0.26241599698551,0.0,0.26241599698551,SchemaMismatchError,none
+OpenLoop_NoVerify,F01_schema_rename,Schema Drift,MEDIUM,1000,False,True,Schema Drift,0.98,True,R_ALIAS_COLUMN,True,True,False,False,0.23629199131391943,30.437749985139817,3223.6547080101445,,gpt-5.4-mini
+OpenLoop_NoVerify,F01_schema_rename,Schema Drift,MEDIUM,1001,False,True,Schema Drift,0.98,True,R_ALIAS_COLUMN,True,True,False,False,0.2519169938750565,39.96112500317395,2267.189457983477,,gpt-5.4-mini
+OpenLoop_NoVerify,F01_schema_rename,Schema Drift,MEDIUM,1002,False,True,Schema Drift,0.98,True,R_ALIAS_COLUMN,True,True,False,False,0.2212919935118407,45.121667004423216,2127.462000004016,,gpt-5.4-mini
+OpenLoop_NoVerify,F01_schema_rename,Schema Drift,MEDIUM,1003,False,True,Schema Drift,0.98,True,R_ALIAS_COLUMN,True,True,False,False,0.29916700441390276,47.047500003827736,1995.441209001001,,gpt-5.4-mini
+OpenLoop_NoVerify,F01_schema_rename,Schema Drift,MEDIUM,1004,False,True,Schema Drift,0.98,True,R_ALIAS_COLUMN,True,True,False,False,0.23025000700727105,44.865625008242205,1756.2326249899343,,gpt-5.4-mini
+OpenLoop_NoVerify,F02_schema_type,Schema Drift,MEDIUM,1000,False,True,Schema Drift,0.98,True,R_COERCE_TYPE,True,False,False,False,0.3138750034850091,2.822624985128641,1580.1314169948455,post-remediation-SchemaMismatchError;,gpt-5.4-mini
+OpenLoop_NoVerify,F02_schema_type,Schema Drift,MEDIUM,1001,False,True,Schema Drift,0.98,True,R_COERCE_TYPE,True,False,False,False,0.3220830112695694,2.2459999890998006,2390.6920829904266,post-remediation-SchemaMismatchError;,gpt-5.4-mini
+OpenLoop_NoVerify,F02_schema_type,Schema Drift,MEDIUM,1002,False,True,Schema Drift,0.98,True,R_COERCE_TYPE,True,False,False,False,0.3205410030204803,3.5612499923445284,1801.0028330027126,post-remediation-SchemaMismatchError;,gpt-5.4-mini
+OpenLoop_NoVerify,F02_schema_type,Schema Drift,MEDIUM,1003,False,True,Schema Drift,0.98,True,R_COERCE_TYPE,True,False,False,False,0.31666699214838445,2.3493329936172813,1664.4020410021767,post-remediation-SchemaMismatchError;,gpt-5.4-mini
+OpenLoop_NoVerify,F02_schema_type,Schema Drift,MEDIUM,1004,False,True,Schema Drift,0.98,True,R_COERCE_TYPE,True,False,False,False,0.33516701660118997,2.6247919886372983,2015.182167000603,post-remediation-SchemaMismatchError;,gpt-5.4-mini
+OpenLoop_NoVerify,F03_format_partial,Format Corruption,LOW,1000,False,True,Format Corruption,0.98,True,R_QUARANTINE,True,True,False,False,2.963208011351526,98.18525001173839,2485.4416659800336,,gpt-5.4-mini
+OpenLoop_NoVerify,F03_format_partial,Format Corruption,LOW,1001,False,True,Format Corruption,0.97,True,R_COERCE_TYPE,True,False,False,False,3.066249977564439,5.671333987265825,1966.6466250200756,post-remediation-ValueError;,gpt-5.4-mini
+OpenLoop_NoVerify,F03_format_partial,Format Corruption,LOW,1002,False,True,Format Corruption,0.97,True,R_COERCE_TYPE,True,False,False,False,4.462708020582795,6.729957996867597,2557.6115000003483,post-remediation-ValueError;,gpt-5.4-mini
+OpenLoop_NoVerify,F03_format_partial,Format Corruption,LOW,1003,False,True,Format Corruption,0.97,True,R_QUARANTINE,True,True,False,False,3.7042920012027025,148.08629199978895,2424.700625007972,,gpt-5.4-mini
+OpenLoop_NoVerify,F03_format_partial,Format Corruption,LOW,1004,False,True,Format Corruption,0.97,True,R_QUARANTINE,True,True,False,False,2.9837919864803553,144.71395799773745,2489.356541977031,,gpt-5.4-mini
+OpenLoop_NoVerify,F04_format_encoding,Format Corruption,LOW,1000,True,False,,0.0,False,,False,True,False,False,22.91537501150742,0.0,22.91537501150742,,gpt-5.4-mini
+OpenLoop_NoVerify,F04_format_encoding,Format Corruption,LOW,1001,True,False,,0.0,False,,False,True,False,False,22.495999990496784,0.0,22.495999990496784,,gpt-5.4-mini
+OpenLoop_NoVerify,F04_format_encoding,Format Corruption,LOW,1002,True,False,,0.0,False,,False,True,False,False,22.770624986151233,0.0,22.770624986151233,,gpt-5.4-mini
+OpenLoop_NoVerify,F04_format_encoding,Format Corruption,LOW,1003,True,False,,0.0,False,,False,True,False,False,22.512333001941442,0.0,22.512333001941442,,gpt-5.4-mini
+OpenLoop_NoVerify,F04_format_encoding,Format Corruption,LOW,1004,True,False,,0.0,False,,False,True,False,False,22.693209000863135,0.0,22.693209000863135,,gpt-5.4-mini
+OpenLoop_NoVerify,F05_drift_units,Semantic Drift,HIGH,1000,True,False,,0.0,False,,False,True,False,False,22.618832997977734,0.0,22.618832997977734,,gpt-5.4-mini
+OpenLoop_NoVerify,F05_drift_units,Semantic Drift,HIGH,1001,True,False,,0.0,False,,False,True,False,False,24.07308400142938,0.0,24.07308400142938,,gpt-5.4-mini
+OpenLoop_NoVerify,F05_drift_units,Semantic Drift,HIGH,1002,True,False,,0.0,False,,False,True,False,False,24.005375016713515,0.0,24.005375016713515,,gpt-5.4-mini
+OpenLoop_NoVerify,F05_drift_units,Semantic Drift,HIGH,1003,True,False,,0.0,False,,False,True,False,False,22.647083998890594,0.0,22.647083998890594,,gpt-5.4-mini
+OpenLoop_NoVerify,F05_drift_units,Semantic Drift,HIGH,1004,True,False,,0.0,False,,False,True,False,False,22.66145800240338,0.0,22.66145800240338,,gpt-5.4-mini
+OpenLoop_NoVerify,F06_drift_nulls,Semantic Drift,HIGH,1000,False,True,Schema Drift,0.97,True,R_QUARANTINE_NULL,True,True,False,False,1.0856669978238642,39.081791997887194,2390.926958003547,,gpt-5.4-mini
+OpenLoop_NoVerify,F06_drift_nulls,Semantic Drift,HIGH,1001,False,True,Schema Drift,0.96,True,R_QUARANTINE_NULL,True,True,False,False,1.0996669880114496,27.148624998517334,1956.6872090217657,,gpt-5.4-mini
+OpenLoop_NoVerify,F06_drift_nulls,Semantic Drift,HIGH,1002,False,True,Schema Drift,0.96,True,R_QUARANTINE_NULL,True,True,False,False,1.1179169814568013,36.767082987353206,2058.4934579965193,,gpt-5.4-mini
+OpenLoop_NoVerify,F06_drift_nulls,Semantic Drift,HIGH,1003,False,True,Schema Drift,0.96,True,R_QUARANTINE_NULL,True,True,False,False,1.1002499959431589,36.41891700681299,2282.8222920070402,,gpt-5.4-mini
+OpenLoop_NoVerify,F06_drift_nulls,Semantic Drift,HIGH,1004,False,True,Schema Drift,0.97,True,R_QUARANTINE_NULL,True,True,False,False,1.0906670067925006,36.739999981364235,2321.3950830104295,,gpt-5.4-mini
+OpenLoop_NoVerify,F07_resource_oom,Resource Exhaustion,LOW,1000,False,True,Resource Exhaustion,0.97,True,R_REDUCE_BATCH,True,True,False,False,436.87254199176095,45.29991597519256,2626.665124989813,,gpt-5.4-mini
+OpenLoop_NoVerify,F07_resource_oom,Resource Exhaustion,LOW,1001,False,True,Resource Exhaustion,0.97,True,R_REDUCE_BATCH,True,True,False,False,399.05954198911786,51.11016699811444,2334.881624992704,,gpt-5.4-mini
+OpenLoop_NoVerify,F07_resource_oom,Resource Exhaustion,LOW,1002,False,True,Resource Exhaustion,0.97,True,R_REDUCE_BATCH,True,True,False,False,397.28291699429974,38.28291699755937,2468.715083989082,,gpt-5.4-mini
+OpenLoop_NoVerify,F07_resource_oom,Resource Exhaustion,LOW,1003,False,True,Resource Exhaustion,0.97,True,R_REDUCE_BATCH,True,True,False,False,440.1848750130739,33.77145799458958,2109.846250008559,,gpt-5.4-mini
+OpenLoop_NoVerify,F07_resource_oom,Resource Exhaustion,LOW,1004,False,True,Resource Exhaustion,0.97,True,R_REDUCE_BATCH,True,True,False,False,423.17808300140314,51.10300000524148,2348.4868750092573,,gpt-5.4-mini
+OpenLoop_NoVerify,F08_dep_outage,Dependency Outage,MEDIUM,1000,False,True,Dependency Outage,0.98,True,R_RETRY_BACKOFF,True,True,False,False,0.006582995411008596,85.55395898292772,1827.6899999764282,,gpt-5.4-mini
+OpenLoop_NoVerify,F08_dep_outage,Dependency Outage,MEDIUM,1001,False,True,Dependency Outage,0.99,True,R_RETRY_BACKOFF,True,True,False,False,0.006624992238357663,103.99283398874104,1572.8187909990083,,gpt-5.4-mini
+OpenLoop_NoVerify,F08_dep_outage,Dependency Outage,MEDIUM,1002,False,True,Dependency Outage,0.99,True,R_RETRY_BACKOFF,True,True,False,False,0.008000002708286047,85.8235840278212,1437.9567909927573,,gpt-5.4-mini
+OpenLoop_NoVerify,F08_dep_outage,Dependency Outage,MEDIUM,1003,False,True,Dependency Outage,0.99,True,R_RETRY_BACKOFF,True,True,False,False,0.006792019121348858,86.26045900746249,1591.559166990919,,gpt-5.4-mini
+OpenLoop_NoVerify,F08_dep_outage,Dependency Outage,MEDIUM,1004,False,True,Dependency Outage,0.98,True,R_RETRY_BACKOFF,True,True,False,False,0.006500020390376449,95.25495799607597,1655.5370000132825,,gpt-5.4-mini
+OpenLoop_NoVerify,F09_dep_partial,Dependency Outage,MEDIUM,1000,True,False,,0.0,False,,False,True,False,False,16.125666006701067,0.0,16.125666006701067,,gpt-5.4-mini
+OpenLoop_NoVerify,F09_dep_partial,Dependency Outage,MEDIUM,1001,True,False,,0.0,False,,False,True,False,False,15.822666988242418,0.0,15.822666988242418,,gpt-5.4-mini
+OpenLoop_NoVerify,F09_dep_partial,Dependency Outage,MEDIUM,1002,True,False,,0.0,False,,False,True,False,False,17.20733300317079,0.0,17.20733300317079,,gpt-5.4-mini
+OpenLoop_NoVerify,F09_dep_partial,Dependency Outage,MEDIUM,1003,True,False,,0.0,False,,False,True,False,False,16.95908297551796,0.0,16.95908297551796,,gpt-5.4-mini
+OpenLoop_NoVerify,F09_dep_partial,Dependency Outage,MEDIUM,1004,True,False,,0.0,False,,False,True,False,False,16.564249992370605,0.0,16.564249992370605,,gpt-5.4-mini
+OpenLoop_NoVerify,F10_logic_divzero,Logic Bug,HIGH,1000,False,True,Logic Bug,0.96,True,R_ROLLBACK_TRANSFORM,True,True,False,False,9.74466698244214,41.29170798114501,2263.215958024375,,gpt-5.4-mini
+OpenLoop_NoVerify,F10_logic_divzero,Logic Bug,HIGH,1001,False,True,Logic Bug,0.97,True,R_ROLLBACK_TRANSFORM,True,True,False,False,9.277125005610287,42.56191698368639,2023.6629169958178,,gpt-5.4-mini
+OpenLoop_NoVerify,F10_logic_divzero,Logic Bug,HIGH,1002,False,True,Logic Bug,0.96,True,R_ROLLBACK_TRANSFORM,True,True,False,False,9.425124997505918,40.640291990712285,1682.521375012584,,gpt-5.4-mini
+OpenLoop_NoVerify,F10_logic_divzero,Logic Bug,HIGH,1003,False,True,Logic Bug,0.97,True,R_ROLLBACK_TRANSFORM,True,True,False,False,9.27350000711158,44.52366699115373,1776.2608750199433,,gpt-5.4-mini
+OpenLoop_NoVerify,F10_logic_divzero,Logic Bug,HIGH,1004,False,True,Logic Bug,0.97,True,R_ROLLBACK_TRANSFORM,True,True,False,False,10.4576250014361,33.279750001383945,2391.166959016118,,gpt-5.4-mini
+OpenLoop_NoVerify,F11_xtenant_slow,Cross-Tenant Contention,MEDIUM,1000,False,True,Logic Bug,0.91,True,R_ROLLBACK_TRANSFORM,True,True,False,False,288.78775000339374,299.77295800927095,3352.3160830081906,,gpt-5.4-mini
+OpenLoop_NoVerify,F11_xtenant_slow,Cross-Tenant Contention,MEDIUM,1001,False,True,Logic Bug,0.86,True,R_ROLLBACK_TRANSFORM,True,True,False,False,294.5695420203265,309.3278340238612,2971.6992499888875,,gpt-5.4-mini
+OpenLoop_NoVerify,F11_xtenant_slow,Cross-Tenant Contention,MEDIUM,1002,False,True,Resource Exhaustion,0.96,True,R_REDUCE_BATCH,True,True,False,False,295.43666599784046,310.30329200439155,2537.2199999983422,,gpt-5.4-mini
+OpenLoop_NoVerify,F11_xtenant_slow,Cross-Tenant Contention,MEDIUM,1003,False,True,Logic Bug,0.86,True,R_ROLLBACK_TRANSFORM,True,True,False,False,296.1237080162391,309.5915830053855,3003.2533330086153,,gpt-5.4-mini
+OpenLoop_NoVerify,F11_xtenant_slow,Cross-Tenant Contention,MEDIUM,1004,False,True,Logic Bug,0.86,True,R_ROLLBACK_TRANSFORM,True,True,False,False,295.7770829962101,303.39120799908414,2990.940417017555,,gpt-5.4-mini
+OpenLoop_NoVerify,F12_composite,Compositional,HIGH,1000,False,True,Schema Drift,0.98,True,R_ALIAS_COLUMN,True,False,False,False,0.22474999423138797,466.57666700775735,2374.7372909856495,post-remediation-ResourceExhaustionError;,gpt-5.4-mini
+OpenLoop_NoVerify,F12_composite,Compositional,HIGH,1001,False,True,Schema Drift,0.98,True,R_ALIAS_COLUMN,True,False,False,False,0.23141701240092516,450.3299999923911,2250.526332994923,post-remediation-ResourceExhaustionError;,gpt-5.4-mini
+OpenLoop_NoVerify,F12_composite,Compositional,HIGH,1002,False,True,Schema Drift,0.98,True,R_ALIAS_COLUMN,True,False,False,False,0.2242499904241413,418.3458330226131,2188.4792920027394,post-remediation-ResourceExhaustionError;,gpt-5.4-mini
+OpenLoop_NoVerify,F12_composite,Compositional,HIGH,1003,False,True,Schema Drift,0.98,True,R_ALIAS_COLUMN,True,False,False,False,0.23162498837336898,428.3452910021879,2119.5060000172816,post-remediation-ResourceExhaustionError;,gpt-5.4-mini
+OpenLoop_NoVerify,F12_composite,Compositional,HIGH,1004,False,True,Schema Drift,0.98,True,R_ALIAS_COLUMN,True,False,False,False,0.2422920078970492,417.74304199498147,2089.7063339943998,post-remediation-ResourceExhaustionError;,gpt-5.4-mini
+ClosedLoop_NoShadow,F01_schema_rename,Schema Drift,MEDIUM,1000,False,True,Schema Drift,0.98,True,R_ALIAS_COLUMN,True,True,False,False,0.3488329821266234,117.62233299668878,1772.2675000259187,,gpt-5.4-mini
+ClosedLoop_NoShadow,F01_schema_rename,Schema Drift,MEDIUM,1001,False,True,Schema Drift,0.98,True,R_ALIAS_COLUMN,True,True,False,False,0.3107090014964342,110.81662500509992,1666.113832994597,,gpt-5.4-mini
+ClosedLoop_NoShadow,F01_schema_rename,Schema Drift,MEDIUM,1002,False,True,Schema Drift,0.98,True,R_ALIAS_COLUMN,True,True,False,False,0.23812500876374543,119.78099998668768,1850.9109579899814,,gpt-5.4-mini
+ClosedLoop_NoShadow,F01_schema_rename,Schema Drift,MEDIUM,1003,False,True,Schema Drift,0.98,True,R_ALIAS_COLUMN,True,True,False,False,0.2230420068372041,117.1732910152059,1866.8587499996647,,gpt-5.4-mini
+ClosedLoop_NoShadow,F01_schema_rename,Schema Drift,MEDIUM,1004,False,True,Schema Drift,0.98,True,R_ALIAS_COLUMN,True,True,False,False,0.30037498800083995,120.39050000021234,2412.3104159953073,,gpt-5.4-mini
+ClosedLoop_NoShadow,F02_schema_type,Schema Drift,MEDIUM,1000,False,True,Schema Drift,0.98,True,R_COERCE_TYPE,False,False,False,True,0.4567079886328429,125.97687498782761,2958.947667008033,,gpt-5.4-mini
+ClosedLoop_NoShadow,F02_schema_type,Schema Drift,MEDIUM,1001,False,True,Schema Drift,0.98,True,R_COERCE_TYPE,False,False,False,True,0.40295900544151664,59.19883298338391,2065.3622910031117,,gpt-5.4-mini
+ClosedLoop_NoShadow,F02_schema_type,Schema Drift,MEDIUM,1002,False,True,Schema Drift,0.98,True,R_COERCE_TYPE,False,False,False,True,0.33016601810231805,51.93345798761584,1876.6391249955632,,gpt-5.4-mini
+ClosedLoop_NoShadow,F02_schema_type,Schema Drift,MEDIUM,1003,False,True,Schema Drift,0.98,True,R_COERCE_TYPE,False,False,False,True,0.44187501771375537,41.291500005172566,1639.6143329911865,,gpt-5.4-mini
+ClosedLoop_NoShadow,F02_schema_type,Schema Drift,MEDIUM,1004,False,True,Schema Drift,0.98,True,R_COERCE_TYPE,False,False,False,True,0.3896669950336218,42.55166699294932,2382.665500015719,,gpt-5.4-mini
+ClosedLoop_NoShadow,F03_format_partial,Format Corruption,LOW,1000,False,True,Logic Bug,0.97,True,R_ROLLBACK_TRANSFORM,False,False,False,True,2.9993749922141433,60.606292012380436,1982.539375021588,,gpt-5.4-mini
+ClosedLoop_NoShadow,F03_format_partial,Format Corruption,LOW,1001,False,True,Format Corruption,0.97,True,R_COERCE_TYPE,False,False,False,True,2.8800839791074395,60.103541996795684,2636.652542016236,,gpt-5.4-mini
+ClosedLoop_NoShadow,F03_format_partial,Format Corruption,LOW,1002,False,True,Format Corruption,0.97,True,R_COERCE_TYPE,False,False,False,True,2.8919999895151705,62.17724998714402,2437.3380839824677,,gpt-5.4-mini
+ClosedLoop_NoShadow,F03_format_partial,Format Corruption,LOW,1003,False,True,Format Corruption,0.97,True,R_COERCE_TYPE,False,False,False,True,3.3858749957289547,61.84487501741387,2287.8271670197137,,gpt-5.4-mini
+ClosedLoop_NoShadow,F03_format_partial,Format Corruption,LOW,1004,False,True,Format Corruption,0.97,True,R_QUARANTINE,True,True,False,False,2.995334012666717,371.5697920124512,2660.5622500064783,,gpt-5.4-mini
+ClosedLoop_NoShadow,F04_format_encoding,Format Corruption,LOW,1000,True,False,,0.0,False,,False,True,False,False,22.96229198691435,0.0,22.96229198691435,,gpt-5.4-mini
+ClosedLoop_NoShadow,F04_format_encoding,Format Corruption,LOW,1001,True,False,,0.0,False,,False,True,False,False,22.664416988845915,0.0,22.664416988845915,,gpt-5.4-mini
+ClosedLoop_NoShadow,F04_format_encoding,Format Corruption,LOW,1002,True,False,,0.0,False,,False,True,False,False,22.6850830076728,0.0,22.6850830076728,,gpt-5.4-mini
+ClosedLoop_NoShadow,F04_format_encoding,Format Corruption,LOW,1003,True,False,,0.0,False,,False,True,False,False,23.22379098040983,0.0,23.22379098040983,,gpt-5.4-mini
+ClosedLoop_NoShadow,F04_format_encoding,Format Corruption,LOW,1004,True,False,,0.0,False,,False,True,False,False,23.336750018643215,0.0,23.336750018643215,,gpt-5.4-mini
+ClosedLoop_NoShadow,F05_drift_units,Semantic Drift,HIGH,1000,True,False,,0.0,False,,False,True,False,False,24.17862499714829,0.0,24.17862499714829,,gpt-5.4-mini
+ClosedLoop_NoShadow,F05_drift_units,Semantic Drift,HIGH,1001,True,False,,0.0,False,,False,True,False,False,25.98279097583145,0.0,25.98279097583145,,gpt-5.4-mini
+ClosedLoop_NoShadow,F05_drift_units,Semantic Drift,HIGH,1002,True,False,,0.0,False,,False,True,False,False,23.371541989035904,0.0,23.371541989035904,,gpt-5.4-mini
+ClosedLoop_NoShadow,F05_drift_units,Semantic Drift,HIGH,1003,True,False,,0.0,False,,False,True,False,False,24.639166018459946,0.0,24.639166018459946,,gpt-5.4-mini
+ClosedLoop_NoShadow,F05_drift_units,Semantic Drift,HIGH,1004,True,False,,0.0,False,,False,True,False,False,24.94170900899917,0.0,24.94170900899917,,gpt-5.4-mini
+ClosedLoop_NoShadow,F06_drift_nulls,Semantic Drift,HIGH,1000,False,True,Schema Drift,0.96,True,R_QUARANTINE_NULL,True,True,False,False,1.12599998828955,156.00116702262312,2180.1627920067403,,gpt-5.4-mini
+ClosedLoop_NoShadow,F06_drift_nulls,Semantic Drift,HIGH,1001,False,True,Schema Drift,0.97,True,R_QUARANTINE_NULL,True,True,False,False,1.2152499984949827,146.0702920157928,1885.0911670015194,,gpt-5.4-mini
+ClosedLoop_NoShadow,F06_drift_nulls,Semantic Drift,HIGH,1002,False,True,Schema Drift,0.97,True,R_QUARANTINE_NULL,True,True,False,False,1.0986669803969562,154.18300000601448,2300.3984579991084,,gpt-5.4-mini
+ClosedLoop_NoShadow,F06_drift_nulls,Semantic Drift,HIGH,1003,False,True,Schema Drift,0.96,True,R_QUARANTINE_NULL,True,True,False,False,1.1518750106915832,156.43983299378306,1994.5176249893848,,gpt-5.4-mini
+ClosedLoop_NoShadow,F06_drift_nulls,Semantic Drift,HIGH,1004,False,True,Schema Drift,0.96,True,R_QUARANTINE_NULL,True,True,False,False,1.1047919979318976,148.02079199580476,1717.8661660000216,,gpt-5.4-mini
+ClosedLoop_NoShadow,F07_resource_oom,Resource Exhaustion,LOW,1000,False,True,Resource Exhaustion,0.98,True,R_REDUCE_BATCH,True,True,False,False,439.2729170212988,128.11554200015962,2112.4678750056773,,gpt-5.4-mini
+ClosedLoop_NoShadow,F07_resource_oom,Resource Exhaustion,LOW,1001,False,True,Resource Exhaustion,0.97,True,R_REDUCE_BATCH,True,True,False,False,397.6219169853721,119.64612500742078,2859.4271250185557,,gpt-5.4-mini
+ClosedLoop_NoShadow,F07_resource_oom,Resource Exhaustion,LOW,1002,False,True,Resource Exhaustion,0.97,True,R_REDUCE_BATCH,True,True,False,False,411.08016602811404,128.35570800234564,2338.0920839845203,,gpt-5.4-mini
+ClosedLoop_NoShadow,F07_resource_oom,Resource Exhaustion,LOW,1003,False,True,Resource Exhaustion,0.98,True,R_REDUCE_BATCH,True,True,False,False,400.33920799032785,125.61262500821613,2184.755333000794,,gpt-5.4-mini
+ClosedLoop_NoShadow,F07_resource_oom,Resource Exhaustion,LOW,1004,False,True,Resource Exhaustion,0.97,True,R_REDUCE_BATCH,True,True,False,False,400.44345799833536,134.18016699142754,2550.4530830075964,,gpt-5.4-mini
+ClosedLoop_NoShadow,F08_dep_outage,Dependency Outage,MEDIUM,1000,False,True,Dependency Outage,0.99,True,R_RETRY_BACKOFF,True,True,False,False,0.005667010555043817,562.1631670219358,6378.551583009539,,gpt-5.4-mini
+ClosedLoop_NoShadow,F08_dep_outage,Dependency Outage,MEDIUM,1001,False,True,Dependency Outage,0.99,True,R_RETRY_BACKOFF,True,True,False,False,0.006083020707592368,608.7987910141237,2037.0970420190133,,gpt-5.4-mini
+ClosedLoop_NoShadow,F08_dep_outage,Dependency Outage,MEDIUM,1002,False,True,Dependency Outage,0.98,True,R_RETRY_BACKOFF,True,True,False,False,0.007208000170066953,558.2062920148019,2684.9842079973314,,gpt-5.4-mini
+ClosedLoop_NoShadow,F08_dep_outage,Dependency Outage,MEDIUM,1003,False,True,Dependency Outage,0.99,True,R_RETRY_BACKOFF,True,True,False,False,0.005792011506855488,550.3652080078609,2013.8602500082925,,gpt-5.4-mini
+ClosedLoop_NoShadow,F08_dep_outage,Dependency Outage,MEDIUM,1004,False,True,Dependency Outage,0.99,True,R_RETRY_BACKOFF,True,True,False,False,0.00733401975594461,560.2448330027983,2149.8863750020973,,gpt-5.4-mini
+ClosedLoop_NoShadow,F09_dep_partial,Dependency Outage,MEDIUM,1000,True,False,,0.0,False,,False,True,False,False,16.066417010733858,0.0,16.066417010733858,,gpt-5.4-mini
+ClosedLoop_NoShadow,F09_dep_partial,Dependency Outage,MEDIUM,1001,True,False,,0.0,False,,False,True,False,False,15.910874994006008,0.0,15.910874994006008,,gpt-5.4-mini
+ClosedLoop_NoShadow,F09_dep_partial,Dependency Outage,MEDIUM,1002,True,False,,0.0,False,,False,True,False,False,17.084040999179706,0.0,17.084040999179706,,gpt-5.4-mini
+ClosedLoop_NoShadow,F09_dep_partial,Dependency Outage,MEDIUM,1003,True,False,,0.0,False,,False,True,False,False,15.910332993371412,0.0,15.910332993371412,,gpt-5.4-mini
+ClosedLoop_NoShadow,F09_dep_partial,Dependency Outage,MEDIUM,1004,True,False,,0.0,False,,False,True,False,False,15.949832974001765,0.0,15.949832974001765,,gpt-5.4-mini
+ClosedLoop_NoShadow,F10_logic_divzero,Logic Bug,HIGH,1000,False,True,Logic Bug,0.97,True,R_COERCE_TYPE,False,False,False,True,10.075333004351705,71.89558300888166,1899.7739999904297,,gpt-5.4-mini
+ClosedLoop_NoShadow,F10_logic_divzero,Logic Bug,HIGH,1001,False,True,Logic Bug,0.96,True,R_ROLLBACK_TRANSFORM,True,True,False,False,9.973542008083314,129.7383329947479,2068.241125001805,,gpt-5.4-mini
+ClosedLoop_NoShadow,F10_logic_divzero,Logic Bug,HIGH,1002,False,True,Logic Bug,0.97,True,R_ROLLBACK_TRANSFORM,True,True,False,False,9.319790988229215,130.46412501716986,2973.0613749998156,,gpt-5.4-mini
+ClosedLoop_NoShadow,F10_logic_divzero,Logic Bug,HIGH,1003,False,True,Logic Bug,0.97,True,R_ROLLBACK_TRANSFORM,True,True,False,False,9.391917003085837,126.08962500235066,1968.4644999797456,,gpt-5.4-mini
+ClosedLoop_NoShadow,F10_logic_divzero,Logic Bug,HIGH,1004,False,True,Logic Bug,0.97,True,R_ROLLBACK_TRANSFORM,True,True,False,False,10.771000001113862,129.7590830072295,2284.4279580167495,,gpt-5.4-mini
+ClosedLoop_NoShadow,F11_xtenant_slow,Cross-Tenant Contention,MEDIUM,1000,False,True,Logic Bug,0.86,True,R_ROLLBACK_TRANSFORM,True,True,False,False,292.36441699322313,677.6025829894934,3874.152124975808,,gpt-5.4-mini
+ClosedLoop_NoShadow,F11_xtenant_slow,Cross-Tenant Contention,MEDIUM,1001,False,True,Compositional,0.91,True,R_REDUCE_BATCH,True,True,False,False,297.1465410082601,685.0096249836497,3372.2312499885447,,gpt-5.4-mini
+ClosedLoop_NoShadow,F11_xtenant_slow,Cross-Tenant Contention,MEDIUM,1002,False,True,Resource Exhaustion,0.93,True,R_REDUCE_BATCH,True,True,False,False,296.9722090056166,693.1455419980921,2816.6550000023562,,gpt-5.4-mini
+ClosedLoop_NoShadow,F11_xtenant_slow,Cross-Tenant Contention,MEDIUM,1003,False,True,Logic Bug,0.88,True,R_ROLLBACK_TRANSFORM,True,True,False,False,296.0147089906968,666.9711669965181,3441.289375012275,,gpt-5.4-mini
+ClosedLoop_NoShadow,F11_xtenant_slow,Cross-Tenant Contention,MEDIUM,1004,False,True,Resource Exhaustion,0.93,True,R_REDUCE_BATCH,True,True,False,False,297.30495798867196,792.8865420108195,3534.595416014781,,gpt-5.4-mini
+ClosedLoop_NoShadow,F12_composite,Compositional,HIGH,1000,False,True,Schema Drift,0.98,True,R_ALIAS_COLUMN,False,False,False,True,0.2867500006686896,498.5140839999076,2839.034333010204,,gpt-5.4-mini
+ClosedLoop_NoShadow,F12_composite,Compositional,HIGH,1001,False,True,Schema Drift,0.98,True,R_ALIAS_COLUMN,False,False,False,True,0.2279579930473119,462.014792021364,2904.394416982541,,gpt-5.4-mini
+ClosedLoop_NoShadow,F12_composite,Compositional,HIGH,1002,False,True,Schema Drift,0.98,True,R_ALIAS_COLUMN,False,False,False,True,0.22862499463371933,454.9156670109369,2439.8829999845475,,gpt-5.4-mini
+ClosedLoop_NoShadow,F12_composite,Compositional,HIGH,1003,False,True,Schema Drift,0.98,True,R_ALIAS_COLUMN,False,False,False,True,0.22524999803863466,453.54712501284666,2439.9452919897158,,gpt-5.4-mini
+ClosedLoop_NoShadow,F12_composite,Compositional,HIGH,1004,False,True,Schema Drift,0.98,True,R_ALIAS_COLUMN,False,False,False,True,0.2597919956315309,456.7913330101874,2182.097542012343,,gpt-5.4-mini
+ClosedLoop_NoMemory,F01_schema_rename,Schema Drift,MEDIUM,1000,False,True,Schema Drift,0.98,True,R_ALIAS_COLUMN,True,True,False,False,0.24287501582875848,121.08512499253266,2111.1826249980368,,gpt-5.4-mini
+ClosedLoop_NoMemory,F01_schema_rename,Schema Drift,MEDIUM,1001,False,True,Schema Drift,0.98,True,R_ALIAS_COLUMN,True,True,False,False,0.2264580107294023,152.6460839959327,2203.2853749988135,,gpt-5.4-mini
+ClosedLoop_NoMemory,F01_schema_rename,Schema Drift,MEDIUM,1002,False,True,Schema Drift,0.98,True,R_ALIAS_COLUMN,True,True,False,False,0.23241600138135254,115.7222079928033,2198.076792003121,,gpt-5.4-mini
+ClosedLoop_NoMemory,F01_schema_rename,Schema Drift,MEDIUM,1003,False,True,Schema Drift,0.99,True,R_ALIAS_COLUMN,True,True,False,False,0.23145799059420824,112.68308397848159,1757.3642079951242,,gpt-5.4-mini
+ClosedLoop_NoMemory,F01_schema_rename,Schema Drift,MEDIUM,1004,False,True,Schema Drift,0.98,True,R_ALIAS_COLUMN,True,True,False,False,0.22012501722201705,116.09066699747927,2043.0697500123642,,gpt-5.4-mini
+ClosedLoop_NoMemory,F02_schema_type,Schema Drift,MEDIUM,1000,False,True,Schema Drift,0.98,True,R_COERCE_TYPE,False,False,False,True,0.340207974659279,58.75650001689792,1839.173208019929,,gpt-5.4-mini
+ClosedLoop_NoMemory,F02_schema_type,Schema Drift,MEDIUM,1001,False,True,Schema Drift,0.98,True,R_COERCE_TYPE,False,False,False,True,0.340958999004215,56.98470797506161,2121.4788340148516,,gpt-5.4-mini
+ClosedLoop_NoMemory,F02_schema_type,Schema Drift,MEDIUM,1002,False,True,Schema Drift,0.98,True,R_COERCE_TYPE,False,False,False,True,0.3448750067036599,59.08495801850222,1567.3270839906763,,gpt-5.4-mini
+ClosedLoop_NoMemory,F02_schema_type,Schema Drift,MEDIUM,1003,False,True,Schema Drift,0.98,True,R_COERCE_TYPE,False,False,False,True,0.3347919846419245,57.32949997764081,2337.0164999796543,,gpt-5.4-mini
+ClosedLoop_NoMemory,F02_schema_type,Schema Drift,MEDIUM,1004,False,True,Schema Drift,0.98,True,R_COERCE_TYPE,False,False,False,True,0.33729197457432747,59.37350000021979,2012.8991250239778,,gpt-5.4-mini
+ClosedLoop_NoMemory,F03_format_partial,Format Corruption,LOW,1000,False,True,Format Corruption,0.97,True,R_COERCE_TYPE,False,False,False,True,2.8999999922234565,61.8330420111306,2522.564458020497,,gpt-5.4-mini
+ClosedLoop_NoMemory,F03_format_partial,Format Corruption,LOW,1001,False,True,Format Corruption,0.97,True,R_COERCE_TYPE,False,False,False,True,2.9360830085352063,59.34233299922198,2476.4599159825593,,gpt-5.4-mini
+ClosedLoop_NoMemory,F03_format_partial,Format Corruption,LOW,1002,False,True,Format Corruption,0.97,True,R_COERCE_TYPE,False,False,False,True,2.9203340236563236,58.6669170006644,2344.236708013341,,gpt-5.4-mini
+ClosedLoop_NoMemory,F03_format_partial,Format Corruption,LOW,1003,False,True,Format Corruption,0.97,True,R_QUARANTINE,True,True,False,False,2.8852910036221147,374.0477499959525,3068.2747499959078,,gpt-5.4-mini
+ClosedLoop_NoMemory,F03_format_partial,Format Corruption,LOW,1004,False,True,Format Corruption,0.97,True,R_COERCE_TYPE,False,False,False,True,2.845792012521997,61.59225001465529,2307.095791999018,,gpt-5.4-mini
+ClosedLoop_NoMemory,F04_format_encoding,Format Corruption,LOW,1000,True,False,,0.0,False,,False,True,False,False,23.331625008722767,0.0,23.331625008722767,,gpt-5.4-mini
+ClosedLoop_NoMemory,F04_format_encoding,Format Corruption,LOW,1001,True,False,,0.0,False,,False,True,False,False,23.132333008106798,0.0,23.132333008106798,,gpt-5.4-mini
+ClosedLoop_NoMemory,F04_format_encoding,Format Corruption,LOW,1002,True,False,,0.0,False,,False,True,False,False,24.48420799919404,0.0,24.48420799919404,,gpt-5.4-mini
+ClosedLoop_NoMemory,F04_format_encoding,Format Corruption,LOW,1003,True,False,,0.0,False,,False,True,False,False,25.649083021562546,0.0,25.649083021562546,,gpt-5.4-mini
+ClosedLoop_NoMemory,F04_format_encoding,Format Corruption,LOW,1004,True,False,,0.0,False,,False,True,False,False,23.368166002910584,0.0,23.368166002910584,,gpt-5.4-mini
+ClosedLoop_NoMemory,F05_drift_units,Semantic Drift,HIGH,1000,True,False,,0.0,False,,False,True,False,False,23.30249999067746,0.0,23.30249999067746,,gpt-5.4-mini
+ClosedLoop_NoMemory,F05_drift_units,Semantic Drift,HIGH,1001,True,False,,0.0,False,,False,True,False,False,23.27750000404194,0.0,23.27750000404194,,gpt-5.4-mini
+ClosedLoop_NoMemory,F05_drift_units,Semantic Drift,HIGH,1002,True,False,,0.0,False,,False,True,False,False,23.235874978126958,0.0,23.235874978126958,,gpt-5.4-mini
+ClosedLoop_NoMemory,F05_drift_units,Semantic Drift,HIGH,1003,True,False,,0.0,False,,False,True,False,False,22.79245899990201,0.0,22.79245899990201,,gpt-5.4-mini
+ClosedLoop_NoMemory,F05_drift_units,Semantic Drift,HIGH,1004,True,False,,0.0,False,,False,True,False,False,22.820625017629936,0.0,22.820625017629936,,gpt-5.4-mini
+ClosedLoop_NoMemory,F06_drift_nulls,Semantic Drift,HIGH,1000,False,True,Schema Drift,0.97,True,R_QUARANTINE_NULL,False,False,False,True,1.0876249871216714,134.81437499285676,2294.20708300313,,gpt-5.4-mini
+ClosedLoop_NoMemory,F06_drift_nulls,Semantic Drift,HIGH,1001,False,True,Schema Drift,0.96,True,R_QUARANTINE_NULL,False,False,False,True,1.088417018763721,119.20391701278277,1732.1147499897052,,gpt-5.4-mini
+ClosedLoop_NoMemory,F06_drift_nulls,Semantic Drift,HIGH,1002,False,True,Schema Drift,0.96,True,R_QUARANTINE_NULL,False,False,False,True,1.0914170125033706,143.91604097909294,2607.770167000126,,gpt-5.4-mini
+ClosedLoop_NoMemory,F06_drift_nulls,Semantic Drift,HIGH,1003,False,True,Schema Drift,0.96,True,R_QUARANTINE_NULL,False,False,False,True,1.4035409840289503,137.17995799379423,1920.2580410055816,,gpt-5.4-mini
+ClosedLoop_NoMemory,F06_drift_nulls,Semantic Drift,HIGH,1004,False,True,Schema Drift,0.97,True,R_QUARANTINE_NULL,False,False,False,True,1.0860000038519502,129.0846670162864,2432.099625002593,,gpt-5.4-mini
+ClosedLoop_NoMemory,F07_resource_oom,Resource Exhaustion,LOW,1000,False,True,Resource Exhaustion,0.97,True,R_REDUCE_BATCH,True,True,False,False,446.19420799426734,125.38800001493655,2442.986625013873,,gpt-5.4-mini
+ClosedLoop_NoMemory,F07_resource_oom,Resource Exhaustion,LOW,1001,False,True,Resource Exhaustion,0.97,True,R_REDUCE_BATCH,True,True,False,False,451.22499999706633,127.27504200302064,2417.1526670106687,,gpt-5.4-mini
+ClosedLoop_NoMemory,F07_resource_oom,Resource Exhaustion,LOW,1002,False,True,Resource Exhaustion,0.98,True,R_REDUCE_BATCH,True,True,False,False,394.87287498195656,169.9347500107251,2237.330790987471,,gpt-5.4-mini
+ClosedLoop_NoMemory,F07_resource_oom,Resource Exhaustion,LOW,1003,False,True,Resource Exhaustion,0.98,True,R_REDUCE_BATCH,True,True,False,False,464.2305839806795,110.86170800263062,2216.3414579990786,,gpt-5.4-mini
+ClosedLoop_NoMemory,F07_resource_oom,Resource Exhaustion,LOW,1004,False,True,Resource Exhaustion,0.97,True,R_REDUCE_BATCH,True,True,False,False,412.216166005237,127.35204098862596,2172.7109999919776,,gpt-5.4-mini
+ClosedLoop_NoMemory,F08_dep_outage,Dependency Outage,MEDIUM,1000,False,True,Dependency Outage,0.99,True,R_RETRY_BACKOFF,True,True,False,False,0.00566698145121336,533.9990830107126,2243.752208974911,,gpt-5.4-mini
+ClosedLoop_NoMemory,F08_dep_outage,Dependency Outage,MEDIUM,1001,False,True,Dependency Outage,0.98,True,R_RETRY_BACKOFF,True,True,False,False,0.006458983989432454,536.9412080035545,2080.2342499955557,,gpt-5.4-mini
+ClosedLoop_NoMemory,F08_dep_outage,Dependency Outage,MEDIUM,1002,False,True,Dependency Outage,0.99,True,R_RETRY_BACKOFF,True,True,False,False,0.006165995728224516,563.2376669964287,1838.822457997594,,gpt-5.4-mini
+ClosedLoop_NoMemory,F08_dep_outage,Dependency Outage,MEDIUM,1003,False,True,Dependency Outage,0.98,True,R_RETRY_BACKOFF,True,True,False,False,0.007208989700302482,555.2868340164423,1930.1212500140537,,gpt-5.4-mini
+ClosedLoop_NoMemory,F08_dep_outage,Dependency Outage,MEDIUM,1004,False,True,Dependency Outage,0.98,True,R_RETRY_BACKOFF,True,True,False,False,0.006167014362290502,565.582125011133,1874.3533329979982,,gpt-5.4-mini
+ClosedLoop_NoMemory,F09_dep_partial,Dependency Outage,MEDIUM,1000,True,False,,0.0,False,,False,True,False,False,17.072291986551136,0.0,17.072291986551136,,gpt-5.4-mini
+ClosedLoop_NoMemory,F09_dep_partial,Dependency Outage,MEDIUM,1001,True,False,,0.0,False,,False,True,False,False,15.838791994610801,0.0,15.838791994610801,,gpt-5.4-mini
+ClosedLoop_NoMemory,F09_dep_partial,Dependency Outage,MEDIUM,1002,True,False,,0.0,False,,False,True,False,False,15.896375000011176,0.0,15.896375000011176,,gpt-5.4-mini
+ClosedLoop_NoMemory,F09_dep_partial,Dependency Outage,MEDIUM,1003,True,False,,0.0,False,,False,True,False,False,15.767207980388775,0.0,15.767207980388775,,gpt-5.4-mini
+ClosedLoop_NoMemory,F09_dep_partial,Dependency Outage,MEDIUM,1004,True,False,,0.0,False,,False,True,False,False,16.961750021437183,0.0,16.961750021437183,,gpt-5.4-mini
+ClosedLoop_NoMemory,F10_logic_divzero,Logic Bug,HIGH,1000,False,True,Logic Bug,0.96,True,R_ROLLBACK_TRANSFORM,True,True,False,False,10.731124988524243,132.7771250216756,2243.0883750203066,,gpt-5.4-mini
+ClosedLoop_NoMemory,F10_logic_divzero,Logic Bug,HIGH,1001,False,True,Logic Bug,0.96,True,R_ROLLBACK_TRANSFORM,True,True,False,False,10.2561250096187,129.05637500807643,1807.6093750132713,,gpt-5.4-mini
+ClosedLoop_NoMemory,F10_logic_divzero,Logic Bug,HIGH,1002,False,True,Logic Bug,0.97,True,R_ROLLBACK_TRANSFORM,True,True,False,False,9.384000004502013,132.47533302637748,2589.170459017623,,gpt-5.4-mini
+ClosedLoop_NoMemory,F10_logic_divzero,Logic Bug,HIGH,1003,False,True,Logic Bug,0.97,True,R_ROLLBACK_TRANSFORM,True,True,False,False,9.324541984824464,126.26424999325536,2294.598665990634,,gpt-5.4-mini
+ClosedLoop_NoMemory,F10_logic_divzero,Logic Bug,HIGH,1004,False,True,Logic Bug,0.96,True,R_ROLLBACK_TRANSFORM,True,True,False,False,9.240625018719584,130.94483301392756,1989.825833006762,,gpt-5.4-mini
+ClosedLoop_NoMemory,F11_xtenant_slow,Cross-Tenant Contention,MEDIUM,1000,False,True,Logic Bug,0.88,True,R_ROLLBACK_TRANSFORM,True,True,False,False,291.8247499910649,657.7656249864958,2944.6709170006216,,gpt-5.4-mini
+ClosedLoop_NoMemory,F11_xtenant_slow,Cross-Tenant Contention,MEDIUM,1001,False,True,Logic Bug,0.86,True,R_ROLLBACK_TRANSFORM,True,True,False,False,294.4917500135489,644.563708017813,3420.464750000974,,gpt-5.4-mini
+ClosedLoop_NoMemory,F11_xtenant_slow,Cross-Tenant Contention,MEDIUM,1002,False,True,Resource Exhaustion,0.93,True,R_REDUCE_BATCH,True,True,False,False,287.86841698456556,638.9715409895871,3407.8974159783684,,gpt-5.4-mini
+ClosedLoop_NoMemory,F11_xtenant_slow,Cross-Tenant Contention,MEDIUM,1003,False,True,Logic Bug,0.91,True,R_ROLLBACK_TRANSFORM,True,True,False,False,287.64783299993724,658.0700000049546,2883.727207983611,,gpt-5.4-mini
+ClosedLoop_NoMemory,F11_xtenant_slow,Cross-Tenant Contention,MEDIUM,1004,False,True,Logic Bug,0.86,True,R_ROLLBACK_TRANSFORM,True,True,False,False,294.04066602000967,731.4108329883311,3608.7675419985317,,gpt-5.4-mini
+ClosedLoop_NoMemory,F12_composite,Compositional,HIGH,1000,False,True,Schema Drift,0.98,True,R_ALIAS_COLUMN,False,False,False,True,0.23004200193099678,488.2736669969745,2119.427875004476,,gpt-5.4-mini
+ClosedLoop_NoMemory,F12_composite,Compositional,HIGH,1001,False,True,Schema Drift,0.98,True,R_ALIAS_COLUMN,False,False,False,True,0.22545800311490893,523.6352090141736,2315.8608339726925,,gpt-5.4-mini
+ClosedLoop_NoMemory,F12_composite,Compositional,HIGH,1002,False,True,Schema Drift,0.99,True,R_ALIAS_COLUMN,False,False,False,True,0.26520900428295135,457.39475000300445,2064.4967919797637,,gpt-5.4-mini
+ClosedLoop_NoMemory,F12_composite,Compositional,HIGH,1003,False,True,Schema Drift,0.98,True,R_ALIAS_COLUMN,False,False,False,True,0.25295899831689894,466.6586660023313,2228.1245839840267,,gpt-5.4-mini
+ClosedLoop_NoMemory,F12_composite,Compositional,HIGH,1004,False,True,Schema Drift,0.98,True,R_ALIAS_COLUMN,False,False,False,True,0.2300000051036477,456.13491599215195,4379.170500003966,,gpt-5.4-mini
+ClosedLoop_Full,F01_schema_rename,Schema Drift,MEDIUM,1000,False,True,Schema Drift,0.98,True,R_ALIAS_COLUMN,True,True,False,False,0.22270900080911815,121.10245900112204,1618.4109580062795,,gpt-5.4-mini
+ClosedLoop_Full,F01_schema_rename,Schema Drift,MEDIUM,1001,False,True,Schema Drift,0.98,True,R_ALIAS_COLUMN,True,True,False,False,0.2299170009791851,120.44354199315421,2042.496249981923,,gpt-5.4-mini
+ClosedLoop_Full,F01_schema_rename,Schema Drift,MEDIUM,1002,False,True,Schema Drift,0.98,True,R_ALIAS_COLUMN,True,True,False,False,0.22229200112633407,115.96633298904635,1930.7928330090363,,gpt-5.4-mini
+ClosedLoop_Full,F01_schema_rename,Schema Drift,MEDIUM,1003,False,True,Schema Drift,0.98,True,R_ALIAS_COLUMN,True,True,False,False,0.2252080012112856,116.29041700507514,1773.0584999953862,,gpt-5.4-mini
+ClosedLoop_Full,F01_schema_rename,Schema Drift,MEDIUM,1004,False,True,Schema Drift,0.98,True,R_ALIAS_COLUMN,True,True,False,False,0.2321670181117952,119.84349999693222,2035.3273329965305,,gpt-5.4-mini
+ClosedLoop_Full,F02_schema_type,Schema Drift,MEDIUM,1000,False,True,Schema Drift,0.98,True,R_COERCE_TYPE,False,False,False,True,0.3620420175138861,58.53699997533113,2037.0957920094952,,gpt-5.4-mini
+ClosedLoop_Full,F02_schema_type,Schema Drift,MEDIUM,1001,False,True,Schema Drift,0.98,True,R_COERCE_TYPE,False,False,False,True,0.35395901068113744,59.30750002153218,1827.374290995067,,gpt-5.4-mini
+ClosedLoop_Full,F02_schema_type,Schema Drift,MEDIUM,1002,False,True,Schema Drift,0.98,True,R_COERCE_TYPE,False,False,False,True,0.3372920036781579,61.75512500340119,2522.492834017612,,gpt-5.4-mini
+ClosedLoop_Full,F02_schema_type,Schema Drift,MEDIUM,1003,False,True,Schema Drift,0.98,True,R_COERCE_TYPE,False,False,False,True,0.34579102066345513,61.36308301938698,1492.3873750085477,,gpt-5.4-mini
+ClosedLoop_Full,F02_schema_type,Schema Drift,MEDIUM,1004,False,True,Schema Drift,0.98,True,R_COERCE_TYPE,False,False,False,True,0.3884999896399677,57.76637501548976,1847.545624972554,,gpt-5.4-mini
+ClosedLoop_Full,F03_format_partial,Format Corruption,LOW,1000,False,True,Format Corruption,0.98,True,R_QUARANTINE,True,True,False,False,2.9660419968422502,263.0466249829624,2505.575207993388,,gpt-5.4-mini
+ClosedLoop_Full,F03_format_partial,Format Corruption,LOW,1001,False,True,Format Corruption,0.97,True,R_COERCE_TYPE,False,False,False,True,2.937624987680465,61.157750023994595,2358.9351249975152,,gpt-5.4-mini
+ClosedLoop_Full,F03_format_partial,Format Corruption,LOW,1002,False,True,Format Corruption,0.98,True,R_COERCE_TYPE,False,False,False,True,2.9590000049211085,62.74850000045262,2520.169416005956,,gpt-5.4-mini
+ClosedLoop_Full,F03_format_partial,Format Corruption,LOW,1003,False,True,Format Corruption,0.97,True,R_COERCE_TYPE,False,False,False,True,3.024459001608193,51.10037498525344,2408.4671669988893,,gpt-5.4-mini
+ClosedLoop_Full,F03_format_partial,Format Corruption,LOW,1004,False,True,Format Corruption,0.97,True,R_COERCE_TYPE,False,False,False,True,3.3311250153928995,60.65891601610929,2243.6741669953335,,gpt-5.4-mini
+ClosedLoop_Full,F04_format_encoding,Format Corruption,LOW,1000,True,False,,0.0,False,,False,True,False,False,23.771667008986697,0.0,23.771667008986697,,gpt-5.4-mini
+ClosedLoop_Full,F04_format_encoding,Format Corruption,LOW,1001,True,False,,0.0,False,,False,True,False,False,23.01483301562257,0.0,23.01483301562257,,gpt-5.4-mini
+ClosedLoop_Full,F04_format_encoding,Format Corruption,LOW,1002,True,False,,0.0,False,,False,True,False,False,22.636457986664027,0.0,22.636457986664027,,gpt-5.4-mini
+ClosedLoop_Full,F04_format_encoding,Format Corruption,LOW,1003,True,False,,0.0,False,,False,True,False,False,23.36979197571054,0.0,23.36979197571054,,gpt-5.4-mini
+ClosedLoop_Full,F04_format_encoding,Format Corruption,LOW,1004,True,False,,0.0,False,,False,True,False,False,23.696499993093312,0.0,23.696499993093312,,gpt-5.4-mini
+ClosedLoop_Full,F05_drift_units,Semantic Drift,HIGH,1000,True,False,,0.0,False,,False,True,False,False,23.833957995520905,0.0,23.833957995520905,,gpt-5.4-mini
+ClosedLoop_Full,F05_drift_units,Semantic Drift,HIGH,1001,True,False,,0.0,False,,False,True,False,False,23.191000014776364,0.0,23.191000014776364,,gpt-5.4-mini
+ClosedLoop_Full,F05_drift_units,Semantic Drift,HIGH,1002,True,False,,0.0,False,,False,True,False,False,23.035375023027882,0.0,23.035375023027882,,gpt-5.4-mini
+ClosedLoop_Full,F05_drift_units,Semantic Drift,HIGH,1003,True,False,,0.0,False,,False,True,False,False,26.65495901601389,0.0,26.65495901601389,,gpt-5.4-mini
+ClosedLoop_Full,F05_drift_units,Semantic Drift,HIGH,1004,True,False,,0.0,False,,False,True,False,False,23.058374994434416,0.0,23.058374994434416,,gpt-5.4-mini
+ClosedLoop_Full,F06_drift_nulls,Semantic Drift,HIGH,1000,False,True,Schema Drift,0.97,True,R_QUARANTINE_NULL,False,False,False,True,1.1505000002216548,134.73462499678135,1728.4778750035912,,gpt-5.4-mini
+ClosedLoop_Full,F06_drift_nulls,Semantic Drift,HIGH,1001,False,True,Schema Drift,0.97,True,R_QUARANTINE_NULL,False,False,False,True,1.079749985365197,127.3957499943208,1799.2477919906378,,gpt-5.4-mini
+ClosedLoop_Full,F06_drift_nulls,Semantic Drift,HIGH,1002,False,True,Schema Drift,0.96,True,R_QUARANTINE_NULL,False,False,False,True,1.122791989473626,136.66854100301862,1809.7154170100112,,gpt-5.4-mini
+ClosedLoop_Full,F06_drift_nulls,Semantic Drift,HIGH,1003,False,True,Schema Drift,0.96,True,R_QUARANTINE_NULL,False,False,False,True,1.1084160069003701,133.23329199920408,2152.9279579990543,,gpt-5.4-mini
+ClosedLoop_Full,F06_drift_nulls,Semantic Drift,HIGH,1004,False,True,Schema Drift,0.96,True,R_QUARANTINE_NULL,False,False,False,True,1.097415981348604,128.82554097450338,1722.3044999991544,,gpt-5.4-mini
+ClosedLoop_Full,F07_resource_oom,Resource Exhaustion,LOW,1000,False,True,Resource Exhaustion,0.97,True,R_REDUCE_BATCH,True,True,False,False,422.3950830055401,182.41820798721164,2502.102292026393,,gpt-5.4-mini
+ClosedLoop_Full,F07_resource_oom,Resource Exhaustion,LOW,1001,False,True,Resource Exhaustion,0.97,True,R_REDUCE_BATCH,True,True,False,False,448.1383749807719,141.50979201076552,2494.148249999853,,gpt-5.4-mini
+ClosedLoop_Full,F07_resource_oom,Resource Exhaustion,LOW,1002,False,True,Resource Exhaustion,0.98,True,R_REDUCE_BATCH,True,True,False,False,422.12479101726785,127.22412502625957,2079.0526250202674,,gpt-5.4-mini
+ClosedLoop_Full,F07_resource_oom,Resource Exhaustion,LOW,1003,False,True,Resource Exhaustion,0.98,True,R_REDUCE_BATCH,True,True,False,False,400.65808399231173,124.3466250016354,2231.6785419825464,,gpt-5.4-mini
+ClosedLoop_Full,F07_resource_oom,Resource Exhaustion,LOW,1004,False,True,Resource Exhaustion,0.97,True,R_REDUCE_BATCH,True,True,False,False,404.1264580155257,127.10758298635483,2247.8733329917304,,gpt-5.4-mini
+ClosedLoop_Full,F08_dep_outage,Dependency Outage,MEDIUM,1000,False,True,Dependency Outage,0.99,True,R_RETRY_BACKOFF,True,True,False,False,0.006207992555573583,554.983958019875,2078.8280830020085,,gpt-5.4-mini
+ClosedLoop_Full,F08_dep_outage,Dependency Outage,MEDIUM,1001,False,True,Dependency Outage,0.99,True,R_RETRY_BACKOFF,True,True,False,False,0.00562501372769475,564.9112079991028,2251.1356250033714,,gpt-5.4-mini
+ClosedLoop_Full,F08_dep_outage,Dependency Outage,MEDIUM,1002,False,True,Dependency Outage,0.99,True,R_RETRY_BACKOFF,True,True,False,False,0.005832989700138569,561.8156669952441,2090.3600829769857,,gpt-5.4-mini
+ClosedLoop_Full,F08_dep_outage,Dependency Outage,MEDIUM,1003,False,True,Dependency Outage,0.98,True,R_RETRY_BACKOFF,True,True,False,False,0.005915993824601173,554.7304579813499,2121.057167008985,,gpt-5.4-mini
+ClosedLoop_Full,F08_dep_outage,Dependency Outage,MEDIUM,1004,False,True,Dependency Outage,0.98,True,R_RETRY_BACKOFF,True,True,False,False,0.006208982085809112,555.5070410191547,1991.2949159916025,,gpt-5.4-mini
+ClosedLoop_Full,F09_dep_partial,Dependency Outage,MEDIUM,1000,True,False,,0.0,False,,False,True,False,False,16.05816700612195,0.0,16.05816700612195,,gpt-5.4-mini
+ClosedLoop_Full,F09_dep_partial,Dependency Outage,MEDIUM,1001,True,False,,0.0,False,,False,True,False,False,15.833915997063741,0.0,15.833915997063741,,gpt-5.4-mini
+ClosedLoop_Full,F09_dep_partial,Dependency Outage,MEDIUM,1002,True,False,,0.0,False,,False,True,False,False,15.78279200475663,0.0,15.78279200475663,,gpt-5.4-mini
+ClosedLoop_Full,F09_dep_partial,Dependency Outage,MEDIUM,1003,True,False,,0.0,False,,False,True,False,False,15.888249996351078,0.0,15.888249996351078,,gpt-5.4-mini
+ClosedLoop_Full,F09_dep_partial,Dependency Outage,MEDIUM,1004,True,False,,0.0,False,,False,True,False,False,15.892874973360449,0.0,15.892874973360449,,gpt-5.4-mini
+ClosedLoop_Full,F10_logic_divzero,Logic Bug,HIGH,1000,False,True,Logic Bug,0.97,True,R_ROLLBACK_TRANSFORM,True,True,False,False,9.541250008624047,127.56233298568986,2372.251207998488,,gpt-5.4-mini
+ClosedLoop_Full,F10_logic_divzero,Logic Bug,HIGH,1001,False,True,Logic Bug,0.96,True,R_ROLLBACK_TRANSFORM,True,True,False,False,9.280917001888156,130.39775000652298,2201.016915991204,,gpt-5.4-mini
+ClosedLoop_Full,F10_logic_divzero,Logic Bug,HIGH,1002,False,True,Logic Bug,0.97,True,R_ROLLBACK_TRANSFORM,True,True,False,False,9.237666992703453,128.47558301291429,1613.767500006361,,gpt-5.4-mini
+ClosedLoop_Full,F10_logic_divzero,Logic Bug,HIGH,1003,False,True,Logic Bug,0.97,True,R_ROLLBACK_TRANSFORM,True,True,False,False,9.33624999015592,129.58570799673907,1828.810583014274,,gpt-5.4-mini
+ClosedLoop_Full,F10_logic_divzero,Logic Bug,HIGH,1004,False,True,Logic Bug,0.97,True,R_ROLLBACK_TRANSFORM,True,True,False,False,9.372208995046094,129.7833749849815,1970.4321250028443,,gpt-5.4-mini
+ClosedLoop_Full,F11_xtenant_slow,Cross-Tenant Contention,MEDIUM,1000,False,True,Resource Exhaustion,0.96,True,R_REDUCE_BATCH,True,True,False,False,297.1643749915529,692.817750008544,3134.712416998809,,gpt-5.4-mini
+ClosedLoop_Full,F11_xtenant_slow,Cross-Tenant Contention,MEDIUM,1001,False,True,Compositional,0.88,True,R_REDUCE_BATCH,True,True,False,False,296.5495410026051,681.4402079908177,3433.5121250187512,,gpt-5.4-mini
+ClosedLoop_Full,F11_xtenant_slow,Cross-Tenant Contention,MEDIUM,1002,False,True,Compositional,0.91,True,R_REDUCE_BATCH,True,True,False,False,303.83879199507646,695.3271249949466,4868.4318749874365,,gpt-5.4-mini
+ClosedLoop_Full,F11_xtenant_slow,Cross-Tenant Contention,MEDIUM,1003,False,True,Resource Exhaustion,0.96,True,R_REDUCE_BATCH,True,True,False,False,300.4679159785155,771.9368329853751,2825.8157079981174,,gpt-5.4-mini
+ClosedLoop_Full,F11_xtenant_slow,Cross-Tenant Contention,MEDIUM,1004,False,True,Resource Exhaustion,0.94,True,R_REDUCE_BATCH,True,True,False,False,301.88983399420977,699.0612499939743,3355.321416980587,,gpt-5.4-mini
+ClosedLoop_Full,F12_composite,Compositional,HIGH,1000,False,True,Schema Drift,0.98,True,R_ALIAS_COLUMN,False,False,False,True,0.22662500850856304,503.60495800850913,2594.539374986198,,gpt-5.4-mini
+ClosedLoop_Full,F12_composite,Compositional,HIGH,1001,False,True,Schema Drift,0.98,True,R_ALIAS_COLUMN,False,False,False,True,0.2292920253239572,439.2727089871187,2141.8520839943085,,gpt-5.4-mini
+ClosedLoop_Full,F12_composite,Compositional,HIGH,1002,False,True,Schema Drift,0.98,True,R_ALIAS_COLUMN,False,False,False,True,0.22995899780653417,457.87295899936,2364.308207994327,,gpt-5.4-mini
+ClosedLoop_Full,F12_composite,Compositional,HIGH,1003,False,True,Schema Drift,0.98,True,R_ALIAS_COLUMN,False,False,False,True,0.32637501135468483,454.0255830215756,2332.081250002375,,gpt-5.4-mini
+ClosedLoop_Full,F12_composite,Compositional,HIGH,1004,False,True,Schema Drift,0.98,True,R_ALIAS_COLUMN,False,False,False,True,0.2210829989053309,475.87308299262077,2429.689958022209,,gpt-5.4-mini

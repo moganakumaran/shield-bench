@@ -1,0 +1,2 @@
+incident_id,model,success,used_fallback,json_parse_retries,input_tokens,output_tokens,latency_ms,usd_cost,rf_findings,rf_codes,top_fault_class,top_remediation_id,top_confidence,error
+incident_00001,gpt-5.4-mini,True,False,0,1040,214,3970.2069759368896,0.0017429999999999998,2,RF-01,Schema Drift,R_ALIAS_COLUMN,0.98,
