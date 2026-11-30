@@ -1,0 +1,7 @@
+# Audited offline environment: CPython 3.12, November 2026.
+# Exact versions used for a reproducibility check; not a claim about the
+# original 2026 experiment environment. Use alongside `pip install -e .`.
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.0
+matplotlib==3.10.8

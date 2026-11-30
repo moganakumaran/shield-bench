@@ -1,0 +1,42 @@
+name: Independent replication or benchmark extension
+description: Report a third-party replication, comparison, counterexample, or documented discrepancy.
+title: "[Evaluation] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for evaluating SHIELD-Bench. Reports of negative results and
+        failed replications are welcome. Do not include API keys or private data.
+  - type: input
+    id: code
+    attributes:
+      label: Benchmark commit or release
+      placeholder: "Git commit SHA or version tag"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Python and dependency versions
+      placeholder: "Python 3.12; numpy 2.3.5; pandas 2.2.3; ..."
+    validations:
+      required: true
+  - type: textarea
+    id: protocol
+    attributes:
+      label: Protocol and comparison
+      description: "Commands, seeds, fault types, baseline, and any model/provider configuration."
+    validations:
+      required: true
+  - type: textarea
+    id: findings
+    attributes:
+      label: Results and deviations
+      description: "Include denominators, uncertainty, failures, and links to logs or public data."
+    validations:
+      required: true
+  - type: textarea
+    id: links
+    attributes:
+      label: Public reproduction link (optional)
+      description: "Repository, preprint, dataset, or paper; no citation is required to file an issue."
