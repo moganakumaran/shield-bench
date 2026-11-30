@@ -1,0 +1,43 @@
+name: Offline reproducibility
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  offline-benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-repro.txt
+      - name: Install audited dependencies and project
+        run: |
+          python -m pip install -r requirements-repro.txt
+          python -m pip install --no-deps -e .
+      - name: Offline LLM tests
+        run: |
+          python -m shield_bench.healer.tests_llm_diagnoser
+          python -m shield_bench.healer.tests_llm_e2e
+          python test_regression_detector.py
+      - name: Run the complete reference study
+        run: |
+          python -m shield_bench.eval.runner --seeds 5 --world_seed 42 --out_dir results
+          python -m shield_bench.eval.analyze --in_dir results
+          python -m shield_bench.eval.validate --in_dir results --seeds 5 --expect-reference
+          python -m shield_bench.eval.figures --in_dir results --out_dir figures-reproduced
+      - name: Upload results and figures
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: shield-bench-offline-results
+          path: |
+            results/
+            figures-reproduced/
+          if-no-files-found: warn
+          retention-days: 30

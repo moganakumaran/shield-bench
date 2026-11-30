@@ -36,5 +36,9 @@ Thumbs.db
 htmlcov/
 .tox/
 
+# Generated reference-study outputs (existing curated results_llm/ stays tracked)
+results/
+figures-reproduced/
+
 # Tarball (the artifact bundle lives one level up; do not double-commit)
 *.tar.gz

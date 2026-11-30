@@ -1,15 +1,26 @@
-# SHIELD-Bench: Empirical Validation Harness
+# SHIELD-Bench: Reproducible Data-Pipeline Self-Healing Benchmark
 
-This repository contains the reference implementation and reproducible
-empirical study for the research proposal **"Closed-Loop LLM-Driven
-Self-Healing for Enterprise Data Pipelines."**
+This public repository contains the benchmark implementation and experimental
+artifacts associated with Mogana Kumaran Sivaraman's IEEE TIC 2026 paper,
+**["Closed-Loop LLM-Driven Self-Healing for Enterprise Data Pipelines"](https://doi.org/10.1109/TIC68483.2026.11703022)**.
+It is designed for independent evaluation, including critical or negative
+replication results.
+
+**Start here:** [Reproducibility protocol](REPRODUCIBILITY.md) ·
+[Independent evaluation guide](docs/INDEPENDENT_EVALUATION.md) ·
+[Researcher outreach plan](docs/RESEARCHER_OUTREACH.md) ·
+[Citation metadata](CITATION.cff) · [MIT license](LICENSE)
+
+The offline reference runner does not call an LLM. The separately provided
+LLM runner requires a model/provider and incurs usage costs. Report their
+results separately: one should not represent deterministic rules as an LLM.
 
 ## What this harness does
 
 It implements the full five-layer architecture from Section IV of the
 paper end-to-end, in standard Python (no LLM API access required), and
 runs a controlled comparison of the proposed Closed-Loop system against
-three ablations and two baselines on a 12-fault library spanning the
+three ablations and one observe-only baseline on a 12-fault library spanning the
 eight failure classes from Figure 3.
 
 The harness produces four result figures (Figs. 4-7 in the paper) and a
@@ -19,9 +30,10 @@ master JSON summary, all from real, seeded runs.
 
 This harness ships with **two runners**, by design:
 
-1. **`shield_bench.eval.runner`** — the reference rule-based evaluation. Zero
-   credentials, ~3 minutes on a single CPU, fully deterministic. This is the
-   evaluation reported in the paper.
+1. **`shield_bench.eval.runner`** — the offline reference evaluation. Zero
+   credentials; seeded, rule-based diagnosis. It tests the closed-loop
+   architecture, but **does not reproduce the LLM-specific measurements**
+   reported in the paper.
 
 2. **`shield_bench.eval.runner_llm`** — the same 300-incident protocol but
    with a real LLM driving the Diagnosis layer. Supports Anthropic Claude,
@@ -63,8 +75,8 @@ here, are:
 - (RQ3) Whether the shadow checker distinguishes regressions that
   the static and replay checkers miss. **Tested in adversarial study.**
 - The structural claim that closed-loop with verification provides a
-  hard safety guarantee that open-loop deployment does not provide.
-  **Demonstrated in Fig. 6.**
+  predicate-bounded safety benefit within the tested fault and remediation
+  space. **Evaluated in Fig. 6; not a universal safety guarantee.**
 - The claim that compositional failures are harder than single-fault
   failures. **Demonstrated in Fig. 5 (Compositional column = 0.00).**
 
@@ -72,13 +84,22 @@ here, are:
 
 ```bash
 # from the project root
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements-repro.txt
+python -m pip install --no-deps -e .
 python -m shield_bench.eval.runner --seeds 5 --out_dir results
 python -m shield_bench.eval.analyze --in_dir results
-python -m shield_bench.eval.figures --in_dir results --out_dir figures
+python -m shield_bench.eval.validate --in_dir results --seeds 5 --expect-reference
+python -m shield_bench.eval.figures --in_dir results --out_dir figures-reproduced
 ```
 
-Total runtime: ~3 minutes on a single CPU. All seeds, all fault
-parameters, all verifier thresholds are deterministic and version-pinned.
+The reference incident outcomes and fault parameters are seeded. Wall-clock
+timings are machine-dependent. The pinned package versions above describe the
+audited Python 3.12 reproduction environment; the exact environment used for
+the original paper's LLM runs may differ. See
+[REPRODUCIBILITY.md](REPRODUCIBILITY.md) for expected output files,
+limitations, and independent checks.
 
 ## Running with a real LLM diagnoser (additive)
 
@@ -126,23 +147,14 @@ python -m shield_bench.eval.runner_llm --seeds 5 --out_dir results_llm
 #                                    tokens, latency, USD cost, RF findings
 ```
 
-**Cost estimate** for a full 300-incident run:
-
-| Model | Approx total cost |
-|---|---|
-| claude-sonnet-4-5 | ~$2.50 |
-| gpt-4o | ~$2.00 |
-| claude-haiku-4-5 | ~$0.30 |
-| gpt-4o-mini | ~$0.10 |
-| open-weights via Together / Groq | $0.05 - $0.30 |
-
-The LLM runner is safe to interrupt: results are written incrementally
+**LLM expenses vary** with provider, model, retries, and current pricing;
+check your provider before running the full suite. The LLM runner is safe to interrupt: results are written incrementally
 and the telemetry CSV records every call (including retries and
 fallback events).
 
 **Offline self-tests** (no credentials, runs in seconds):
 ```bash
-python -m shield_bench.healer.tests_llm_diagnoser  # 39 unit tests
+python -m shield_bench.healer.tests_llm_diagnoser  # offline checks; optional provider SDK paths may skip
 python -m shield_bench.healer.tests_llm_e2e        # 18 e2e tests
 ```
 
@@ -164,7 +176,7 @@ shield_bench/
     synthesis.py          # 10 concrete remediations
     verification.py       # static + replay + shadow safety gate
     controller.py         # Incident Memory + closed-loop controller
-    tests_llm_diagnoser.py# 39 offline unit tests (mock client)
+    tests_llm_diagnoser.py# offline checks (mock client)
     tests_llm_e2e.py      # 18 end-to-end integration tests
   eval/
     runner.py      # reference: 5 configs × 12 faults × 5 seeds, rule-based
@@ -180,9 +192,9 @@ test_regression_detector.py   # sanity-check the regression gate
    distributional properties but is not real production data. Real
    workloads have correlations and edge cases this harness does not
    capture. The harness can be re-pointed at any DataFrame source.
-2. **Rule-based diagnoser.** As noted, LLM-specific reasoning failures
-   are not measured here. A planned extension swaps in a real LLM
-   client behind the `LLMDiagnoser` interface.
+2. **Rule-based vs LLM diagnosis.** The reference run cannot test LLM
+   reasoning failures. The separate LLM runner supports real model calls,
+   but results depend on provider versions, prompts, and model behavior.
 3. **Closed remediation set.** Synthesis draws from a fixed library of
    10 remediations. A real LLM synthesizer would generate novel patches
    whose verification cost may be much higher (Repilot-style or
@@ -190,15 +202,21 @@ test_regression_detector.py   # sanity-check the regression gate
 4. **Sample size.** 5 seeds × 12 faults = 60 incidents per config.
    This is enough for direction-of-effect signals (which we report
    with 95% CI in Fig. 4) but not for tight effect-size estimates.
-   Full-scale deployment of SHIELD-Bench is itself a Phase-2
-   deliverable of the proposed work.
+   Additional fault families, seeds, and independent datasets are needed.
 
-## Dependencies
+## Installation and citation
 
-- Python ≥ 3.10
-- pandas
-- numpy
-- scipy
-- matplotlib
+The package supports Python ≥ 3.10; the audited offline protocol uses Python
+3.12 and [`requirements-repro.txt`](requirements-repro.txt). The offline
+benchmark needs `numpy`, `pandas`, `scipy`, and `matplotlib` but no GPU or API
+credentials. Optional LLM provider dependencies are available using
+`pip install -e '.[openai]'` or `pip install -e '.[anthropic]'`.
 
-That is the entire dependency footprint. No GPU, no LLM API.
+Please cite the **paper** when discussing the published approach, and include
+the **SHIELD-Bench version and Git commit SHA** when using this software for a
+comparison or replication. GitHub's "Cite this repository" button reads
+[`CITATION.cff`](CITATION.cff). A citation is appropriate when the work is
+actually used; it is never a condition of receiving help or filing an issue.
+
+Contributions, reproductions, discrepancies, and well-documented negative
+findings are welcome via [GitHub Issues](https://github.com/moganakumaran/shield-bench/issues).

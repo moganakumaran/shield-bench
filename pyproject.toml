@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shield-bench"
+version = "0.1.0"
+description = "Reproducible benchmark for closed-loop data-pipeline remediation"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Mogana Kumaran Sivaraman"}]
+dependencies = [
+  "numpy>=1.24,<3",
+  "pandas>=2.0,<3",
+  "scipy>=1.10,<2",
+  "matplotlib>=3.7,<4",
+]
+
+[project.optional-dependencies]
+openai = ["openai>=1,<3"]
+anthropic = ["anthropic>=0.40,<1"]
+
+[project.urls]
+Homepage = "https://github.com/moganakumaran/shield-bench"
+Repository = "https://github.com/moganakumaran/shield-bench"
+Publication = "https://doi.org/10.1109/TIC68483.2026.11703022"
+
+[tool.setuptools.packages.find]
+include = ["shield_bench*"]
